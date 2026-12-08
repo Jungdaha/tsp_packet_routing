@@ -1,0 +1,54 @@
+{
+  "name": "small_1_known_square (n=4)",
+  "description": "Hand-calculated symmetric 4-node network. Optimal tour [0, 1, 2, 3] has cost 40.0.",
+  "asymmetric": false,
+  "known_optimal_cost": 40.0,
+  "points": [
+    {
+      "id": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": 1,
+      "x": 10.0,
+      "y": 0.0
+    },
+    {
+      "id": 2,
+      "x": 10.0,
+      "y": 10.0
+    },
+    {
+      "id": 3,
+      "x": 0.0,
+      "y": 10.0
+    }
+  ],
+  "cost_matrix": [
+    [
+      0.0,
+      10.0,
+      25.0,
+      10.0
+    ],
+    [
+      10.0,
+      0.0,
+      10.0,
+      25.0
+    ],
+    [
+      25.0,
+      10.0,
+      0.0,
+      10.0
+    ],
+    [
+      10.0,
+      25.0,
+      10.0,
+      0.0
+    ]
+  ]
+}
